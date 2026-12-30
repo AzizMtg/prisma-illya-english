@@ -72,4 +72,8 @@ line break. See [GLOSSARY.md](GLOSSARY.md) for names and terms.
 
 The lettering uses M PLUS Rounded 1c (SIL Open Font License, see `tools/fonts/OFL.txt`).
 
-This is a fan project. It is not connected to the owners of the game or of Fate/kaleid liner Prisma Illya.
+## Licence and fan work notice
+
+This is an unofficial fan project. It is not connected to or approved by the owners of the game or of
+Fate/kaleid liner Prisma Illya, and it claims no rights in them. What this project added is under the
+[MIT License](LICENSE). That licence can't give permission for the original game or its story: see [NOTICE.md](NOTICE.md).
