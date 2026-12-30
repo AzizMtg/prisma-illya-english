@@ -3,6 +3,7 @@
 /ProjectIllyaV0/
 /tools/extracted/
 /tools/build/
+/tools/dist/
 /tools/azahar/
 *.3ds
 *.cia

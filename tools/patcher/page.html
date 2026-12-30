@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Prisma Illya English patcher</title>
+<style>
+:root { color-scheme: light dark; --bg: #eef6fb; --card: #fff; --ink: #33222a; --soft: #6b5a63; --line: #d9c7d0; --pink: #c42a62; --on: #fff; --bad: #b3261e; --good: #1b6e3c; }
+@media (prefers-color-scheme: dark) { :root { --bg: #16202a; --card: #1f2b37; --ink: #f3ebef; --soft: #b9aab2; --line: #45525f; --pink: #ff8db3; --on: #2b0d18; --bad: #ffb4ab; --good: #8fd9a8; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .4rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+p { margin: 0 0 .8rem; }
+.soft { color: var(--soft); }
+section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem; margin: 1rem 0; }
+label { display: block; padding: .35rem 0; }
+#drop { border: 2px dashed var(--line); border-radius: 10px; padding: 1.1rem; overflow-wrap: anywhere; }
+#drop.over { border-color: var(--pink); }
+input[type=file] { font: inherit; max-width: 100%; }
+input[type=radio] { accent-color: var(--pink); margin-right: .5rem; }
+button { font: inherit; font-weight: 700; color: var(--on); background: var(--pink); border: 0; border-radius: 10px; padding: .75rem 1.3rem; cursor: pointer; }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+progress { width: 100%; accent-color: var(--pink); margin-top: .9rem; }
+#status { margin: .9rem 0 0; min-height: 1.55em; }
+#status.bad { color: var(--bad); } #status.good { color: var(--good); font-weight: 600; }
+ol { margin: 0; padding-left: 1.3rem; } li { margin: .3rem 0; }
+code { font-size: .92em; overflow-wrap: anywhere; }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+<h1>Prisma Illya English patcher</h1>
+<p>Makes the English patch for the Japanese 3DS game <i>Fate/kaleid liner Prisma Illya</i> from your own copy.</p>
+<p class="soft">Version @VERSION@. Your game stays on this device: the page works offline, uploads nothing and doesn't change your file. The translation was made with AI.</p>
+
+<section>
+<h2>1. Where do you play?</h2>
+<label><input type="radio" name="where" value="azahar" checked>Azahar emulator (PC, Android)</label>
+<label><input type="radio" name="where" value="luma">Nintendo 3DS with Luma3DS</label>
+</section>
+
+<section>
+<h2 id="pick">2. Choose your game</h2>
+<div id="drop">
+<input type="file" id="file" accept=".3ds,.cci,.cxi,.cia,.app" aria-labelledby="pick">
+<p class="soft" style="margin:.6rem 0 0">Or drop it here. It must be a decrypted <code>.3ds</code>, <code>.cci</code>, <code>.cxi</code> or <code>.cia</code> file.</p>
+</div>
+</section>
+
+<section>
+<h2>3. Make the patch</h2>
+<button id="go" disabled>Make the English patch</button>
+<progress id="bar" max="1" value="0" hidden></progress>
+<p id="status" role="status">Choose your game first.</p>
+</section>
+
+<section>
+<h2>4. Install it</h2>
+<ol id="azahar">
+<li>In Azahar, right-click the game and choose <b>Open Mods Location</b>.</li>
+<li>Unpack the zip into the folder that opens. <code>romfs</code> and <code>code.ips</code> must be directly inside it.</li>
+<li>Start the game.</li>
+</ol>
+<ol id="luma" hidden>
+<li>Unpack the zip onto your SD card. It adds the folder <code>luma/titles/@TITLE@</code>.</li>
+<li>Hold <b>Select</b> while turning on the console and switch on <b>Enable game patching</b>.</li>
+<li>Start the game.</li>
+</ol>
+<p class="soft" style="margin:.8rem 0 0">To go back to Japanese, delete those files again.</p>
+</section>
+
+<p class="soft">This is a fan project. It is not connected to the owners of the game, and it contains no copy of the game.</p>
+</main>
+<script type="application/json" id="patch">@PATCH@</script>
+<script type="text/plain" id="ops">@OPS@</script>
+<script>
+@SCRIPT@
+</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const patch = JSON.parse($("patch").textContent);
+let game = null, busy = false;
+const where = () => document.querySelector("[name=where]:checked").value;
+function say(text, kind = "") { $("status").textContent = text; $("status").className = kind; }
+function choose(file) {
+  if (busy || !file) return;
+  game = file;
+  $("go").disabled = false;
+  say("Ready: " + file.name);
+}
+$("file").onchange = () => choose($("file").files[0]);
+for (const r of document.querySelectorAll("[name=where]"))
+  r.onchange = () => { $("azahar").hidden = where() !== "azahar"; $("luma").hidden = where() !== "luma"; };
+addEventListener("dragover", e => { e.preventDefault(); $("drop").classList.add("over"); });
+addEventListener("dragleave", e => { if (!e.relatedTarget) $("drop").classList.remove("over"); });
+addEventListener("drop", e => { e.preventDefault(); $("drop").classList.remove("over"); choose(e.dataTransfer.files[0]); });
+$("go").onclick = async () => {
+  busy = true; $("go").disabled = true; $("bar").hidden = false; $("bar").value = 0;
+  say("Working...");
+  try {
+    if (typeof DecompressionStream === "undefined") throw new PatchError("This browser is too old. Please use a current version of Firefox, Chrome, Edge or Safari.");
+    const luma = where() === "luma";
+    const packed = Uint8Array.from(atob($("ops").textContent), c => c.charCodeAt(0));
+    const zip = await buildPatch(game, patch, await inflate(packed), luma ? "luma/titles/" + patch.title + "/" : "", x => { $("bar").value = x; });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(zip);
+    a.download = luma ? "prisma-illya-english-3ds.zip" : "prisma-illya-english-azahar.zip";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    say("Done! " + a.download + " is in your downloads. Now follow step 4.", "good");
+  } catch (e) {
+    $("bar").hidden = true;
+    say(e instanceof PatchError ? e.message : "Something went wrong: " + e.message, "bad");
+  }
+  busy = false; $("go").disabled = false;
+};
+</script>
+</body>
+</html>
