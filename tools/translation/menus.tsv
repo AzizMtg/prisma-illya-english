@@ -1,0 +1,626 @@
+f77f7e60e0f4	Shotgun Element
+82cb12e312c9	Fires a spread of magic shots. Powerful, but short range.
+1a44e92426b0	U/Shotgun Element
+e8bd65337979	Mid-tier. A wider, stronger spread of magic shots.
+c2e8ed260112	R/Shotgun Element
+174e054cfe3f	Top-tier. An even wider, stronger spread of magic shots.
+54f0f2b835d1	Homing Element
+874554bd9888	Fires a magic shot that homes in on the enemy.
+9de864e3d244	U/Homing Element
+1df256085b8c	Mid-tier. Fires 3 homing magic shots in a row.
+ea13851dc453	R/Homing Element
+757835c3468b	Top-tier. Fires 5 homing magic shots in a row.
+7220e01f1321	Fire Element
+722a89bd8e40	Launches a fireball ahead.
+958552f98b29	U/Fire Element
+c49f30c44768	Mid-tier. Launches 2 stronger fireballs in a row.
+2bd838d00302	R/Fire Element
+d575890151ff	Top-tier. Launches 3 stronger fireballs in a row.
+33c1b927203b	Charge Element
+a31de1649905	Fires a charged blast. Powerful, but leaves you open.
+ed23f45e8307	U/Charge Element
+ad2990959427	Mid-tier. A stronger charged blast, but leaves you open.
+cdfe084e623a	R/Charge Element
+40d000d2ffca	Top-tier. A very strong charged blast, but leaves you open.
+395378adf6d1	Poison Element
+ec06cd109e5b	Poisons the target. It loses HP for 4 seconds.
+2f02802b6b03	U/Poison Element
+0fa666951f3a	Mid-tier. Poisons the target. It loses HP for 7 seconds.
+689dc6247a38	R/Poison Element
+f3d912d097fb	Top-tier. Poisons the target. It loses HP for 10 seconds.
+feb9513ca7df	Slash Element
+1b12f8ac4681	A slash that cuts through obstacles, even Mirror.
+cd7660486429	U/Slash Element
+462603d36f91	Mid-tier. A strong slash that cuts through all, even Mirror.
+e85a44a992de	R/Slash Element
+7baa54eb746b	Top-tier. A strong slash that cuts through all, even Mirror.
+6fc653e17a72	Wind Element
+87f2bebda65b	Sends a powerful tornado ahead.
+3180c84f4ff7	U/Wind Element
+aefb6eda70b2	Mid-tier. Sends 2 powerful tornadoes ahead.
+2dd6294ebc2a	R/Wind Element
+0d4dc024de9e	Top-tier. Sends 3 even stronger tornadoes that lift enemies.
+0e26e2a4b923	Ice Element
+3d39318ced08	Makes an icicle. Fire it with Y. (Using a new card fires all.)
+df3f18286a57	U/Ice Element
+d0132dfd0d27	Mid-tier. 3 icicles. Fire with Y. (Using a new card fires all.)
+23ecb42a363b	R/Ice Element
+8d7f45ff8fd1	Top-tier. 5 icicles. Fire with Y. (Using a new card fires all.)
+fb3db98ec449	Light Element
+09f8a02ff923	Fires a beam of light that can hit several times.
+bbb1d9c7359c	U/Light Element
+4012ff617e87	Mid-tier. A powerful beam that can hit several times.
+39ecb069c33f	R/Light Element
+14357019c2cd	Top-tier. An even stronger beam that can hit several times.
+9ef589def2ae	Fireworks Element
+d10595c84d0d	Fireworks burst all around you. The range is short.
+0c101224389f	U/Fireworks Element
+fb2855a3502e	Mid-tier. Fireworks burst around you over a wider area.
+4ed8ea282346	R/Fireworks Element
+d6ddbf533ed0	Top-tier. Fireworks deal big damage over a wide area.
+cd4c0f2eb0c4	Thunder Element
+6ad7417f070d	Attacks with an electric shock. The range is short.
+2da030ea25e1	U/Thunder Element
+45f5fa777cf3	Mid-tier. A stronger shock over a wide area ahead.
+e4f0dc4e268b	R/Thunder Element
+e1832c35234a	Top-tier. An even stronger shock over a wide area ahead.
+20b24ba6daf8	Invisible Element
+58606bfa4dd0	You vanish and can't be locked on to for 3 seconds.
+4727e0a31af3	U/Invisible Element
+6b7b0eef7dcf	Mid-tier. You vanish and can't be locked on to for 4 seconds.
+40b7b948d027	R/Invisible Element
+7da4518503e3	Top-tier. You vanish and can't be locked on to for 5 seconds.
+f3da566234fc	Barrier Element
+fdb4d3dff811	A barrier blocks melee, but not ranged attacks, for 3 seconds.
+63e50886ee8a	U/Barrier Element
+2231a97a5ae0	Mid-tier. Blocks melee, but not ranged attacks, for 4 seconds.
+a5bc7b5c59cb	R/Barrier Element
+c3cb0a30d9e7	Top-tier. Blocks melee, but not ranged attacks, for 5 seconds.
+b93c0c65c4a1	Binding Element
+ffcfbd5dcae6	Anti-magic cloth slows a foe and stops its attacks for 3 sec.
+e43686c3295b	U/Binding Element
+67f2bb41a7f3	Mid-tier. Slows a foe and stops its attacks for 4 seconds.
+e9fbb77ea648	R/Binding Element
+82716b8edce9	Top-tier. Slows a foe and stops its attacks for 5 seconds.
+99441c59597e	Mirror Element
+487df87ad5a9	A barrier ahead reflects ranged attacks for 3 seconds.
+3e2334745973	U/Mirror Element
+29821f7f469a	Mid-tier. A barrier reflects ranged attacks for 5 seconds.
+a00c05ddf5c9	R/Mirror Element
+cf0fcc2b953b	Top-tier. A barrier reflects ranged attacks for 7 seconds.
+f1938966005e	Swamp Element
+038cf4ece8fb	A swamp slows the target down for 4 seconds.
+7bf7011338d3	U/Swamp Element
+dc3640a8a2b4	Mid-tier. A swamp slows the target down for 6 seconds.
+ad1c6497a0a8	R/Swamp Element
+f6b8e5a1eb62	Top-tier. A swamp slows the target down for 8 seconds.
+a9564c4df62a	Gravity Element
+b24d51ed41f7	Enemies in the gravity field can't move for 3 seconds.
+34cce5e89f59	U/Gravity Element
+82143b1957f6	Mid-tier. Enemies in the field can't move for 4 seconds.
+972a21a5ec6f	R/Gravity Element
+977c5e58bda9	Top-tier. Enemies in the field can't move for 5 seconds.
+eacb37530306	Flash Element
+f1d29001fcb1	A flash of light ahead blinds enemies for 5 seconds.
+67e8c583b5fe	U/Flash Element
+cde230c657ff	Mid-tier. A flash ahead blinds enemies for 7 seconds.
+4284b2bd2a8a	R/Flash Element
+a6dc6ccc14c3	Top-tier. A flash ahead blinds enemies for 8 seconds.
+35a64697898f	Warp Element
+788380552473	Warps the target to a low point in the air.
+0f1d64925695	U/Warp Element
+05b376b96d98	Mid-tier. Warps the target farther away.
+32ea14963347	R/Warp Element
+91e2c273e53e	Top-tier. Warps the target even farther away.
+e2daaf07248d	Drain Element
+baa60437f976	Drains the target's SP to restore yours for 3 seconds.
+d8006a610eb9	U/Drain Element
+7698da56c848	Mid-tier. Drains the target's SP to yours for 7 seconds.
+78ae1712ff45	R/Drain Element
+94fa85663c8a	Top-tier. Drains the target's SP to yours for 10 seconds.
+4c715721dfef	Vortex Element
+34b959684c08	A vortex pulls enemies to its center for 5 seconds.
+ee98ad192917	U/Vortex Element
+816c7f79916f	Mid-tier. A vortex pulls in enemies for 7 seconds.
+b03f5f7bb4f0	R/Vortex Element
+1e5239a9e121	Top-tier. A vortex pulls in enemies for 10 seconds.
+41057d51cfe3	Pain Element
+657616113abe	For 8 sec, the target also takes 30% of the damage you take.
+ec1eb5d7d9df	U/Pain Element
+90c6e7b559b7	Mid-tier. For 8 sec, the target takes 50% of your damage.
+687ac9481780	R/Pain Element
+d05f2867d7c3	Top-tier. For 8 sec, the target takes 100% of your damage.
+3a6fe644d0aa	Heal Element
+61b97551a4e8	Restores 10% of your HP.
+859f3247d603	U/Heal Element
+0d8dbfe433d9	Mid-tier. Restores 30% of your HP.
+9297ec6303e4	R/Heal Element
+a6d45489f4ad	Top-tier. Restores 50% of your HP.
+401e83398978	Sword Element
+5092161965cb	Your melee attack power is x1.2 for 10 seconds.
+260e7ffec90d	U/Sword Element
+3bf5baafd523	Mid-tier. Your melee attack power is x1.5 for 10 seconds.
+54fdee1e0ed3	R/Sword Element
+1acdc69e7387	Top-tier. Your melee attack power is x2 for 10 seconds.
+b8d9f83572b8	Boots Element
+80d5cbe013a4	Your movement speed is x1.2 for 10 seconds.
+3eded628a09b	U/Boots Element
+3447ecd2287b	Mid-tier. Your movement speed is x1.5 for 10 seconds.
+bad910ea06ac	R/Boots Element
+a32cc6ae9c41	Top-tier. Your movement speed is x2 for 10 seconds.
+668a74a4e3e4	Shield Element
+691f5f3fd399	You take 20% less damage for 10 seconds.
+55e1eda8493d	U/Shield Element
+856ef2e07478	Mid-tier. You take 50% less damage for 10 seconds.
+3b28390c016f	R/Shield Element
+3df285f61b00	Top-tier. You take 70% less damage for 10 seconds.
+c6e11be59ad9	Bow Element
+5202cf6d44d0	Your ranged attack power is x1.2 for 10 seconds.
+51ab28a8b85a	U/Bow Element
+e49907fb98d4	Mid-tier. Your ranged attack power is x1.5 for 10 seconds.
+80c9f1f5de4b	R/Bow Element
+eeeef7de77ee	Top-tier. Your ranged attack power is x2 for 10 seconds.
+9f1a74498126	Revival Element
+5beeb2793d71	If your HP reaches 0, you revive at once with 10% HP.
+b2d30b30be3f	U/Revival Element
+a0708edc11b4	Mid-tier. If your HP reaches 0, you revive with 25% HP.
+0d2229c0598a	R/Revival Element
+e9e8ddc82a41	Top-tier. If your HP reaches 0, you revive with 50% HP.
+17885a2c8748	Dispel Element
+54542a7e4773	3 sec: immune to Pain, Poison, Drain, Void, Flash, Binding.
+c10bd05dbcf5	U/Dispel Element
+1e9325527535	5 sec: immune to Pain, Poison, Drain, Void, Flash, Binding.
+97eb246a9984	R/Dispel Element
+851dea27a566	10 sec: immune to Pain, Poison, Drain, Void, Flash, Binding.
+842dd246484a	Void Element
+8556d942e7a6	Fires a shot. Its target can't act for 4 sec or until attacked.
+94a0ea937f0b	U/Void Element
+15530c136bf6	Mid-tier. Target can't act for 7 sec or until attacked.
+7f221ed3c786	R/Void Element
+0bb42e6f1e20	Top-tier. Target can't act for 10 sec or until attacked.
+446150cf859f	Search Element
+d040ce6947cb	Lights up all enemies, even invisible ones, for 4 seconds.
+0a3b51f9d104	U/Search Element
+1ed9a37c7771	Mid-tier. Lights up all, even invisible foes, for 7 seconds.
+261f1a85015f	R/Search Element
+dd4fa87cffa1	Top-tier. Lights up all, even invisible foes, for 10 seconds.
+63f6609458b4	Escape Element
+29eaf5d53a8f	Warps you to a random spot. No damage for 1 second after.
+5be98b3af833	U/Escape Element
+341f979c5fb3	Mid-tier. Warps you to a random spot. No damage for 3 seconds.
+19dce66ca680	R/Escape Element
+bd925841de93	Top-tier. Warps you to a random spot. No damage for 5 seconds.
+dc701575b697	Pink Star Element
+4015ceed6543	All 5: x5 attack/speed, -90% damage, 30 sec. Some cards clash.
+2538823fed32	Yellow Star Element
+d647c3f3c01d	Blue Star Element
+174808e9b37b	Red Star Element
+7f17a8dd2575	Green Star Element
+2fcf268195f6	Final Element
+e3ee718a4555	Unleashes your character's special attack.
+5e1815ff53fc	Saber
+6706311183ac	15 seconds. 30% HP or more: Include. Below 30% HP: Install.
+dd23370f4ab8	Archer
+6d4103509936	Lancer
+4d06f337f74d	Assassin
+25f96b0866bb	Rider
+1e10c4140894	Caster
+8878b609788a	Berserker
+2a28d91518a9	Illya
+c12034906c8a	An ordinary schoolgirl, until Ruby sweet-talked her into magic.
+282af237cadc	Miyu
+d54c91e249c0	A cool girl, smart and athletic. She serves Luvia as a maid.
+7e96cc0e342b	Rin
+785caf22b9e7	A gifted mage. Ruby left her, so she dragged Illya into the mission.
+c9dbed1b137c	Luvia
+9e15454623a3	Lady of the noble Edelfelt family. Very rich and very haughty.
+c21b94983107	Spirit of the sword. Excels at all and wields a mighty holy sword.
+dd97421c767a	Spirit of the bow. An all-rounder who also fights with swords.
+477b6fc31b31	Spirit of the lance. Agile and strong up close, it fights as a savage beast.
+4c29aacc9fb4	Spirit of assassination. Weak, but its stealth can corner any foe.
+17427916c2ae	Spirit of the mount. Fast and agile, with an overwhelming charge.
+2c630ba0f5cc	Spirit of magecraft. A mage from the Age of Gods, says Rin.
+8278e93144aa	Spirit of madness. Called the strongest for his might and speed.
+cf8a75bdc7e2	!Fuyuki Bridge
+9870ae4b3a94	A bridge and both its banks. Bridge use and ranged attacks decide it.
+ac91388f3c74	!Outer Forest
+03e758bc5070	Trees and bushes hide your enemies, but they also make ambushes easy.
+5e2f76b28e08	!Center Building
+01282dc4d753	It is easy to lose sight of enemies on its three roofs. Falling can hurt you.
+4adfe6bca0d8	!Homurahara
+3922b3c5a8bc	Attack from the roof's height. The school yard has no cover.
+0ea700aec683	!Fuyuki Port
+5dd7412deb20	A maze of containers. Learn the layout to get behind enemies.
+2047cb95efb5	!Luvia's House
+b1163661d719	The two tunnel entrances are the key. It's narrow, but good for traps.
+3d26146fefba	!Ryudou Temple
+5bfcc0b2fb60	The gate between the open grounds and the stairs is good for traps.
+2eb13db9d2ce	Magical Star
+22c059ff47ed	The bumpy ground blocks ranged attacks. Be ready to fight up close.
+6771b0c87854	Archer: Melee 1
+14906c9ca2ec	Plays Archer's|first melee attack voice.
+6e5daede5eac	Archer: Melee 2
+00e58a20d7c4	Plays Archer's|second melee attack voice.
+15904f1e169e	Archer: Ranged
+224cd5a5830f	Plays Archer's|ranged attack voice.
+2a36e6d6d458	Archer: Damage
+493dd3093d98	Plays Archer's|voice when taking damage.
+c15ddf562937	Archer: Down
+d0a32b5f4164	Plays Archer's|voice when knocked down.
+7c349483007e	Archer: Special
+48b34456017f	Plays Archer's|special attack voice.
+bcc597784363	Archer: Victory
+e5b3ddaf1090	Plays Archer's|victory voice.
+c11797afe2c7	Archer: Defeat
+3f5382a5d8f9	Plays Archer's|defeat voice.
+ebe250f48c44	Archer: Draw
+3d7dbacdc636	Plays Archer's|voice for a draw.
+350af0ded9ee	Assassin: Melee 1
+ca0e3090e677	Plays Assassin's|first melee attack voice.
+ee16de13ad4b	Assassin: Melee 2
+16df6fc0040c	Plays Assassin's|second melee attack voice.
+859c1593f205	Assassin: Ranged
+383f711b3383	Plays Assassin's|ranged attack voice.
+8da5674dda47	Assassin: Damage
+70a1d3f93300	Plays Assassin's|voice when taking damage.
+2c3978dd55b8	Assassin: Down
+1573c63a481e	Plays Assassin's|voice when knocked down.
+00be043ac3f8	Assassin: Special
+01740e117117	Plays Assassin's|special attack voice.
+05686b50b50a	Assassin: Victory
+270ec461263d	Plays Assassin's|victory voice.
+67a5c25bb423	Assassin: Defeat
+51a2c9030246	Plays Assassin's|defeat voice.
+fc584e361dc6	Assassin: Draw
+559d5569c363	Plays Assassin's|voice for a draw.
+f7edf8224e5e	Berserker: Melee 1
+38dd89b6dded	Plays Berserker's|first melee attack voice.
+ff86c5ec344d	Berserker: Melee 2
+bdad6ba3e90a	Plays Berserker's|second melee attack voice.
+c234ef2cbfd1	Berserker: Damage
+00efe133701b	Plays Berserker's|voice when taking damage.
+40efa9405910	Berserker: Down
+cae60b3b55ce	Plays Berserker's|voice when knocked down.
+5120593fc446	Berserker: Special
+10026ba0b68c	Plays Berserker's|special attack voice.
+2e99aff44d2c	Berserker: Victory
+0e35a6be34ac	Plays Berserker's|victory voice.
+d48c6cd8738e	Berserker: Defeat
+b61941075ae0	Plays Berserker's|defeat voice.
+051f9202d7e2	Berserker: Draw
+1f206c0944c4	Plays Berserker's|voice for a draw.
+e8ddca5a6aec	Caster: Melee 1
+f69183e44c6d	Plays Caster's|first melee attack voice.
+c84ba17b7642	Caster: Melee 2
+c3c86db1d7cd	Plays Caster's|second melee attack voice.
+10305f07ed6d	Caster: Ranged
+20924c0e5d6f	Plays Caster's|ranged attack voice.
+e072e0601bfb	Caster: Damage
+c701cf051d3f	Plays Caster's|voice when taking damage.
+987dd5039024	Caster: Down
+fd1ee1b37630	Plays Caster's|voice when knocked down.
+e585e1ae8dce	Caster: Special
+00c89f8c1e40	Plays Caster's|special attack voice.
+77a70524542a	Caster: Victory
+acea1a9cc832	Plays Caster's|victory voice.
+991d0618ce1b	Caster: Defeat
+5e19ce6ae39f	Plays Caster's|defeat voice.
+f5e2d34e81a4	Caster: Draw
+2c06df10ecc2	Plays Caster's|voice for a draw.
+68269f990091	Illya: Melee 1
+ca7603422958	Plays Illya's|first melee attack voice.
+0608d6e418f2	Illya: Melee 2
+ab2dee52150e	Plays Illya's|second melee attack voice.
+03cd56de1851	Illya: Ranged
+63b572779786	Plays Illya's|ranged attack voice.
+89352dd4dac5	Illya: Card Use
+c9cd406cbf9a	Plays Illya's|card use voice.
+89bb98c53312	Illya: Damage
+8e3d73868d33	Plays Illya's|voice when taking damage.
+d2ec7848a602	Illya: Down
+b0d1eb00c5d9	Plays Illya's|voice when knocked down.
+13e4b348c49d	Illya: Special
+ff5837a7a6fe	Plays Illya's|special attack voice.
+8bf8fafd74c8	Illya: Victory
+dee29bdbc394	Plays Illya's|victory voice.
+e5fc36fab55a	Illya: Defeat
+682fde5c0650	Plays Illya's|defeat voice.
+286035884475	Illya: Draw
+11ce03e7afe7	Plays Illya's|voice for a draw.
+0974345221ec	Lancer: Melee 1
+c921db662941	Plays Lancer's|first melee attack voice.
+34aa1c8aa049	Lancer: Melee 2
+4c9c49f40a9d	Plays Lancer's|second melee attack voice.
+1320b3ad3ea6	Lancer: Damage
+55a8b190feae	Plays Lancer's|voice when taking damage.
+7317598c92d1	Lancer: Down
+f28d965e37f1	Plays Lancer's|voice when knocked down.
+b54b01ec9a65	Lancer: Special
+1942e643b435	Plays Lancer's|special attack voice.
+a1dd4d7c9e29	Lancer: Victory
+51615e52d53a	Plays Lancer's|victory voice.
+44fd376dd86b	Lancer: Defeat
+289fbcb2267c	Plays Lancer's|defeat voice.
+4e9db4f44341	Lancer: Draw
+9a955bd203c5	Plays Lancer's|voice for a draw.
+74a5d57e0f72	Luvia: Melee 1
+792ea5049b70	Plays Luvia's|first melee attack voice.
+8d82bf682d6c	Luvia: Melee 2
+f90d97e94b05	Plays Luvia's|second melee attack voice.
+a9351046d719	Luvia: Ranged
+c8b2937ec5bf	Plays Luvia's|ranged attack voice.
+d3eeed87bf90	Luvia: Card Use
+2dc3f8081f9c	Plays Luvia's|card use voice.
+4f16cd13c522	Luvia: Damage
+6d5c52b46078	Plays Luvia's|voice when taking damage.
+4a844374160f	Luvia: Down
+968f2cd27114	Plays Luvia's|voice when knocked down.
+8308f4d02965	Luvia: Special
+a19800406b85	Plays Luvia's|special attack voice.
+d5279cdcba6b	Luvia: Victory
+c407c1a5c0f6	Plays Luvia's|victory voice.
+2353adc3dd49	Luvia: Defeat
+403e7aa75738	Plays Luvia's|defeat voice.
+7127642739f8	Luvia: Draw
+20fc387407f8	Plays Luvia's|voice for a draw.
+7911d4abe52a	Miyu: Melee 1
+65ea278a9936	Plays Miyu's|first melee attack voice.
+5d626f429106	Miyu: Melee 2
+6212795309e4	Plays Miyu's|second melee attack voice.
+ca7d521a5094	Miyu: Ranged
+9eb043f04213	Plays Miyu's|ranged attack voice.
+8414ed8b2da6	Miyu: Card Use
+e92065385163	Plays Miyu's|card use voice.
+56e5c6e90fe3	Miyu: Damage
+ab549e6d12c0	Plays Miyu's|voice when taking damage.
+8941c3da7a29	Miyu: Down
+2fbbcfeccf45	Plays Miyu's|voice when knocked down.
+4a766936eec0	Miyu: Special
+53ca8957b60c	Plays Miyu's|special attack voice.
+6911df5f661e	Miyu: Victory
+28c123ad26b0	Plays Miyu's|victory voice.
+e1925e661856	Miyu: Defeat
+44f9659d049f	Plays Miyu's|defeat voice.
+d25305884358	Miyu: Draw
+0e4c06205f2f	Plays Miyu's|voice for a draw.
+f98e0eb9f8ee	Rider: Melee 1
+08ed98aba888	Plays Rider's|first melee attack voice.
+25959a55edd7	Rider: Melee 2
+36e1b0f30323	Plays Rider's|second melee attack voice.
+ba6f08d0fb61	Rider: Ranged
+72482d0de4c5	Plays Rider's|ranged attack voice.
+6d32809cc2cd	Rider: Damage
+64666c52f314	Plays Rider's|voice when taking damage.
+40f4c2c7032c	Rider: Down
+49fd9724d1f6	Plays Rider's|voice when knocked down.
+2889666790e0	Rider: Special
+008179df2632	Plays Rider's|special attack voice.
+faf43a4896a8	Rider: Victory
+bdda4b93b422	Plays Rider's|victory voice.
+36fb7031d23d	Rider: Defeat
+3e9d52c0226d	Plays Rider's|defeat voice.
+07b13f914d65	Rider: Draw
+cd64acfdbbc2	Plays Rider's|voice for a draw.
+38c6a31726f7	Rin: Melee 1
+b5d911099bab	Plays Rin's|first melee attack voice.
+795a2f61b9ad	Rin: Melee 2
+ae6dfd4f47f4	Plays Rin's|second melee attack voice.
+a8ac7190766d	Rin: Ranged
+df30ee216b4e	Plays Rin's|ranged attack voice.
+b23f8d2b4f3f	Rin: Card Use
+695fc08aff91	Plays Rin's|card use voice.
+43b66b57b0ca	Rin: Damage
+967fe008e84f	Plays Rin's|voice when taking damage.
+cffb96445743	Rin: Down
+941684073b45	Plays Rin's|voice when knocked down.
+aacd34c22b19	Rin: Special
+cba9dd24b64a	Plays Rin's|special attack voice.
+09d32d13b2f0	Rin: Victory
+67191cb2831d	Plays Rin's|victory voice.
+ae6c05c7bd23	Rin: Defeat
+3c678938a0ca	Plays Rin's|defeat voice.
+e5e4f85bc374	Rin: Draw
+77fa3234a396	Plays Rin's|voice for a draw.
+905f6f7cfdd4	Saber: Melee 1
+fbbf8915953e	Plays Saber's|first melee attack voice.
+3e72f0a44a65	Saber: Melee 2
+8f0ff3f2e305	Plays Saber's|second melee attack voice.
+339b88ed0b65	Saber: Ranged
+9f0657c05a41	Plays Saber's|ranged attack voice.
+a9053a25f5e2	Saber: Damage
+33395e87b931	Plays Saber's|voice when taking damage.
+3b43780e0d45	Saber: Down
+e521185038fc	Plays Saber's|voice when knocked down.
+56e0d3470d80	Saber: Special
+e571211e8014	Plays Saber's|special attack voice.
+6682e3614800	Saber: Victory
+9c561f8556b2	Plays Saber's|victory voice.
+c42bd4119e28	Saber: Defeat
+823e9e3a421e	Plays Saber's|defeat voice.
+cff0fe3aa27f	Saber: Draw
+bc41879343ec	Plays Saber's|voice for a draw.
+4ef1b4b0500d	Stop fast-forwarding?
+35b77a903cef	Fast-forward the event?
+5604fb828b9c	Skip the event?
+8b985b2ae6d3	Choose where you want to go.
+05d129072ffb	Choose an item from the menu.
+b798279d6c29	Ruby
+47b4753f220d	Title
+8f99b5f7c588	Menu
+d249144673bc	Town Map
+b455992783ae	Outer Forest
+cbf85eae00e0	Warehouse
+84867ad1accc	Magical Star
+a051db2e9960	Cozy
+64ac5c1304d6	Hostility
+c9eec7c49485	Encounter
+373d10f862a3	Girls' Battle
+608ea57575d5	Moving
+3bfe2266430c	Comedy
+3c2ba00033a4	Sad
+2949d100bd55	Victory
+8e72993d13fb	Defeat
+a22934078dc4	Illya GOOD
+9646edacd957	Illya BAD
+9c69010cb874	Miyu GOOD
+f9c51bce62df	Miyu BAD
+79891c206a9d	Rin GOOD
+5415c42016a7	Rin BAD
+09ed2ae8c83a	Luvia GOOD
+517ee1a80769	Luvia BAD
+6497fa9dbaba	Staff Roll
+cd346b1137a1	Let's learn the basic controls here.
+9ff5f31ac446	Every master must walk this path!
+0a41d2dce7d7	We call this lesson the tutorial.
+1559ea8bf9fc	Let's start right away! Are you ready?
+a8c5c115db9b	Oh, the cards in your deck are only for
+42b498b1dc6c	this lesson, not for the main game!
+5c7c665c5a39	Also, about the buttons:
+a9f8406f6d5e	The tutorial uses the default settings.
+210086510803	If you changed them in the Options,
+967799b0eaa4	that has no effect here. Please note!
+32c7818df513	First, movement. Move around with
+682e65487fd3	the Circle Pad. That's not the D-Pad!
+d5da3c70b36d	Yes, just like that! That's my master!
+1f3f918c147e	No, I'm not making fun of you!
+608aa4df8dbc	Next up is jumping. Jump with B.
+236b62447718	Hold it down to keep rising for a while.
+cf1b111bfda8	Very well done!
+47c7f450dfae	Let's master everything in one go!
+3e411c94aced	You can dash with A. A dash in mid-air
+027619e0a69a	is pretty, too!
+70d84ca578bb	You can't dash or rise when the red
+4b79fa618d5c	gauge at the top left is at 0.
+d2664ba00afe	Next, the camera! Swing it around by
+c7a101d6c874	pressing left or right on the D-Pad!
+5337bfc500e2	Looking good! Are you all right so far?
+8985e7f2b051	Then on to the next step! Yahoo!!
+24afdec0de11	Is an enemy on screen? There is! Now
+d14cefc09086	lock on by pressing up on the D-Pad!
+9f034c4bcf3c	If you can see other enemies, press
+29a9b289671f	down on the D-Pad to switch targets.
+1ee6fa12de88	You can also cancel the lock-on.
+75215e5d7b5c	Try pressing up on the D-Pad again.
+f91537f10cb6	Is the lock-on gone? Remember how
+b5bc1ac3af33	to switch and how to cancel!
+9723f3305ebe	Time to attack! Lock on once more,
+b74baf2de80e	and then press Y.
+0e8ee42831eb	This is your ranged attack. Judge the
+6dbeee05ec82	distance well before you use it!
+0ac6f4a27e20	Now let's try a melee attack! Get close
+4ae92828f59b	to the enemy and press Y. Here we go!
+585f0d1928e8	Locking on matters. Don't forget it.
+065aa6320ee8	Now it's time to use an Element Card!
+8b44245115e9	Element Cards are on the lower screen
+1a38b85ae99f	now. Press X to try and use one.
+4e1a665fcdae	You collect Element Cards by playing
+f98d8046fd07	"Seven Days"!
+0fdeb27e418d	That's it for the controls. Bring the
+45d2a19504ef	enemy's HP to 0 and you win, master!
+41b5af784cd0	But if the blue HP gauge at the top
+fab9db463c43	left hits 0, we lose. So don't lose!
+9be219bad05b	That's the end of Ruby's tutorial!
+5d28d632a84e	I expect great things, my master!
+ae6094bad754	"Play Alone": 1 player, offline.|"Multiplayer": local wireless battles!
+29444f1c0269	Play Alone
+9c0f2e3c8034	Multiplayer
+709d52f169f8	Create a room as the host, or find one to join! Which will it be?
+5fafd86de1ca	Create Room
+1084b2d9f1d9	Find a Room
+0c5404c79f5a	Set each option with left and right on the D-Pad, then press A!
+6eca126a21ba	Choose a character and team. Solo matches don't need a team.
+36e0899e6622	Choose one of your 3 decks to use in the battle!
+583066c0e658	!None
+f8ebb2e79fa0	Choose a room to join. You can't enter a room with 4 players.
+1a2e920ba7c6	!None
+3b972a0a1a5f	Is everyone ready? If so, press A! Let the battle begin!
+55b81bab1987	Rematch
+fb0afe612b2b	Quit to Title
+ca5fdc2e3f5a	Waiting for other players...
+71a714f2a9bf	Players
+f210c44efe8f	Rules
+5408c1debd59	Map
+933c5ad6a00d	Time
+614189b3887e	Character
+6e0bc0c364ba	Level
+767511401620	Team
+9a962a713131	2P
+34a829ab4b1f	3P
+200616373d01	4P
+74e0b896551e	2P + 1 COM
+abffe9cfcd84	2P + 2 COM
+471049f07af4	3P + 1 COM
+3cf9e645e259	Solo
+46e22f574e3a	Team
+d69b9b0b94fd	Sapphire
+6cd83d6d8773	Weak
+7cda072d452b	Normal
+e7474e865416	Max
+a7ef0610ad88	Sync error occurred.
+b677491f163e	A player left, so no rematch is possible.
+84eec65f8f5b	No error details.
+0fa53c7d7522	The connection was cut.
+3c13f89d2409	Wireless is turned off.
+7bece8d319ca	The network could not be found.
+e0f904ac0a87	The network is full.
+489a74edc83f	The room is closed.
+61b8e3cedc2c	Connection timed out.
+75566e13227f	Invalid data received.
+0e444d6ed4ab	You were disconnected.
+8713dc9dae5f	You were kicked.
+03c65b713a70	Connection error.
+b3dac93fbf7f	Connection mismatch.
+376b68831b0a	Disconnected due to a connection problem.
+77e4f16adeec	Choose a deck to edit! Build it with cards that suit your fighting style.
+d01de7a1c6c5	Attack Cards
+d289c2cfa06f	Defense Cards
+4c886b9b3ea5	Support Cards
+30eddcbfbcba	Class Cards
+b08db30f8988	All Cards
+29be36f3b1d3	Illya Voice
+be9c1444597d	Miyu Voice
+713c74150ebd	Rin Voice
+7eee8ae0be9a	Luvia Voice
+884bf3547de5	Saber Voice
+1e3e014f10ec	Archer Voice
+43a0b75abced	Lancer Voice
+e1bb30864a1d	Assassin Voice
+8ac4b25a6a8d	Rider Voice
+ed278b52a611	Caster Voice
+5df1514e20e1	Berserker Voice
+df2b01b08c5a	Buttons
+29245578952a	Sound
+751e90252ee2	Extras
+5c18c45cc607	You can change all kinds of settings here. Please choose one!
+63d8f43c5bda	Attack
+aa1cc068c9f6	Dash
+72846f25bfe6	Jump
+e7892e0fc82f	Magic
+7343fe7557dc	Change the buttons used in battle. Find the controls you like best!
+2b5f6dac4828	Adjust the volume. 8 is the default. Please be considerate of others!
+fa2a02ddf01a	See the endings you've unlocked again and listen to lovely music!
+b4b6fe0bb60b	Reset all settings?
+72aec2515cc2	I'm going to save, all right? Please choose a slot.
+8550745cde17	Save to File %d?
+dbebf54d247e	Saving! As you know, never turn off the power while saving!
+7b7e68084e45	Saving...
+be0676bfcc21	All saved! Take a break, then it's back to the mission!
+73222ac213cc	Save complete.
+8986f28023fe	Time to load! Please choose the data to load.
+619d551bcb13	Is this the save data you want to load?
+737a73420283	Start with File %d?
+03cb3cefb88c	Loading! As you know, never turn off the power!
+561c1b96f3b5	Loading...
+fb5c8a7568ad	All loaded! Now, let's go for it!
+7b77667f3901	Load complete.
+8d4b3c0e69a3	Seven Days
+4b5432a4e83c	Prisma Battle
+0415c50e6da3	Deck Editor
+f3a897156767	Gallery
+6e0510a6658f	Options
+fb3a3ef67179	Tutorial
+4504041df95e	New Game
+e4b44d8d4d76	Continue
+4aa6071729eb	EASY enemies are easier to beat, but rare cards are harder to find.
+92e81fb2d160	NORMAL is for action game fans. Rare cards are a bit easier to find.
+d77bc06dc5fd	HARD enemies are really tough! But rare cards seem easier to find!

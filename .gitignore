@@ -1,0 +1,14 @@
+# The game, anything taken from it and other people's work never go into this repository.
+/ROM/
+/ProjectIllyaV0/
+/tools/extracted/
+/tools/build/
+/tools/azahar/
+*.3ds
+*.cia
+*.cci
+*.bin
+# Working copy with the original Japanese text
+/tools/translation/start_main.json
+__pycache__/
+*.png
