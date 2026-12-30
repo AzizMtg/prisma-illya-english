@@ -1,9 +1,9 @@
 """Check a built patch against the original game: check.py <romfs> <out dir>
 
-Everything except text must be unchanged, no Japanese may be left, and all story text must fit.
+Everything except text (also the text in images) must be unchanged, no Japanese may be left, and all story text must fit.
 """
 import os, sys
-import luac52 as L, menus, story
+import bclim, images, luac52 as L, menus, story
 from bcfnt import Font
 from textio import JP
 
@@ -55,6 +55,39 @@ for path in L.scripts(root):
         for token in ("\\[CARD]", "\\[DAY]", "\\[ACTION]"):
             if "".join(ja).count(token) != "".join(en).count(token):
                 bad.append("%s: %s differs: %s" % (rel, token, en))
+
+# Images: every named image is changed everywhere it is used, and nothing else in the archives differs.
+old = {images.find(sys.argv[1], name) for name in images.IMAGES}
+pics = 0
+for d, _, files in os.walk(sys.argv[1] + "/layout"):
+    for file in files:
+        path = os.path.join(d, file)
+        rel = os.path.relpath(path, sys.argv[1]).replace("\\", "/")
+        dest = os.path.join(sys.argv[2], "romfs", rel)
+        if not file.endswith(".arc"):
+            continue
+        a = open(path, "rb").read()
+        parts = bclim.arc_files(a)
+        todo = {k for k, (o, size) in parts.items() if a[o:o + size] in old}
+        if not os.path.exists(dest):
+            bad += ["%s: %s is not in the patch" % (rel, k) for k in todo]
+            continue
+        b, want = open(dest, "rb").read(), bytearray(a)
+        if len(a) != len(b):
+            bad.append(rel + ": size differs")
+            continue
+        for k in todo:
+            o, size = parts[k]
+            pics += 1
+            if b[o:o + size] == a[o:o + size]:
+                bad.append("%s: %s is unchanged" % (rel, k))
+            if b[o + size - 40:o + size] != a[o + size - 40:o + size]:
+                bad.append("%s: %s has another format" % (rel, k))
+            want[o:o + size] = b[o:o + size]
+        if rel[7:] in images.MOVE:
+            images.move_panes(want, dict(images.MOVE[rel[7:]]))
+        if want != b:
+            bad.append(rel + ": something other than the images changed")
 print("\n".join(bad))
-print("%d patched scripts, %d story messages checked, %d problems" % (n, msgs, len(bad)))
+print("%d patched scripts, %d story messages and %d image places checked, %d problems" % (n, msgs, pics, len(bad)))
 sys.exit(bool(bad))

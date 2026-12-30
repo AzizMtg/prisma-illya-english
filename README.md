@@ -11,14 +11,14 @@ The translation was made with AI (Claude) and has not been fully playtested yet.
 |---|---|
 | Story (4,825 different messages) | Translated |
 | Menus, cards, characters, maps, tutorial (626 texts) and labels built into the program | Translated |
-| Text drawn inside images (screen titles, some buttons, yes/no) | Still Japanese |
+| Text drawn inside images (63: title logo, screen titles, buttons, map menu, day counter, character names) | Redrawn in English |
 | Voices and videos | Japanese, no subtitles |
 | Full playthrough | Not done |
 | Real 3DS | Not tested, only the Azahar emulator |
 
 ## Build the patch
 
-You need Python 3.10 or newer, a shell such as Git Bash, and the files of your own decrypted game.
+You need Python 3.10 or newer with `pip install numpy pillow opencv-python`, a shell such as Git Bash, and the files of your own decrypted game.
 
 ```sh
 cd tools
@@ -51,8 +51,12 @@ line break. See [GLOSSARY.md](GLOSSARY.md) for names and terms.
 | `luac52.py` | Reads and writes the game's compiled Lua scripts |
 | `bcfnt.py` | Measures text with the game's font |
 | `story.py`, `menus.py` | Number, check and insert the translation |
+| `images.py` | Draws the English lettering into the images; add a file name at the end for a before/after picture |
+| `bclim.py` | Reads and writes the game's image files |
 | `patch_engine.py`, `patch_code.py` | Small changes that English text needs |
 | `check.py` | Checks a finished patch against the original |
 | `play.py`, `play.ps1` | Send keys to Azahar and take screenshots (Windows) |
+
+The lettering uses M PLUS Rounded 1c (SIL Open Font License, see `tools/fonts/OFL.txt`).
 
 This is a fan project. It is not connected to the owners of the game or of Fate/kaleid liner Prisma Illya.
